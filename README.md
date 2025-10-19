@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Visão Pública Consultoria
 
 Site institucional da Visão Pública Consultoria, especializada em controle interno e auditoria para a administração pública.
@@ -55,3 +56,6 @@ Para alterar cores e estilos, edite o arquivo `css/style.css` e as variáveis CS
 Para personalizar as informações de contato, altere o arquivo `index.html` na seção de contato e rodapé.
 
 Para alterar cores e estilos, edite o arquivo `css/style.css` e as variáveis CSS no início do arquivo.
+=======
+# visaopublica
+>>>>>>> 02765d738fd2e6edf5e65e35ab1637515a1344b9
